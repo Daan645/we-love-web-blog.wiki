@@ -1,0 +1,1 @@
+Ik kijk vaak op MDN omdat hier mooie voorbeelden staan over code en blogs. Laatst kwam ik er achter dat er een manier is om pop-ups te maken zonder javascript. Je kunt hier kennelijk een detail en een summary voor gebruiken hoe vet! Ook kom ik hier vaak als ik nieuwe inspiratie wil op doen voor code.
